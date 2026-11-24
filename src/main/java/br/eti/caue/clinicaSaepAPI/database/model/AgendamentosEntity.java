@@ -48,5 +48,5 @@ public class AgendamentosEntity {
     
     @ManyToOne
     @JoinColumn(name = "idPet", nullable = false) // FK referenciando a tabela de pets
-    private PetsEntity pet; // Guardando todas as inoformações dos pets nessa var (Inclusive o tutor)
+    private PetsEntity pet; // Guardando todas as informações dos pets nessa var (Inclusive o tutor)
 }
