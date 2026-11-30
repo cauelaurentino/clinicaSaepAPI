@@ -8,7 +8,7 @@ package br.eti.caue.clinicaSaepAPI.database.dto;
 
 public record PetsRequestDTO(
     String nomePet,
-    int raca,
+    String raca,
     Long idTutor // Puxamos somente o ID, depois o controller e service pegam esse id e buscam o objeto TutoresEntity inteiro.
     ) {
     // Aqui deixamos vazio, os próximos passos como conexão com o banco serão feitos com o controller e o service

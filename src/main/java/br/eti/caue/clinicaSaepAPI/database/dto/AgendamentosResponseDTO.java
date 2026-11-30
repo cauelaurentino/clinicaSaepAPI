@@ -4,10 +4,20 @@
  */
 package br.eti.caue.clinicaSaepAPI.database.dto;
 
-/**
- *
- * @author digma
- */
-public record AgendamentosResponseDTO() {
+import java.time.LocalDateTime;
+
+// No ResponseDTO escolhemos o que será informado do banco, então informações não necessárias não são enviadas por segurança (Dados Sensíveis)
+
+public record AgendamentosResponseDTO(
+    LocalDateTime datahora,
+    String servico,   
+    Double valor,
+    Long idPet,
+    String nomePet,
+    String raca,
+    Long idTutor,
+    String nomeTutor,
+    int telefoneTutor 
+) {
 
 }

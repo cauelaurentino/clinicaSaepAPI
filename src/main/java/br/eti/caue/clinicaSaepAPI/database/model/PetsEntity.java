@@ -39,7 +39,7 @@ public class PetsEntity {
     @Column (nullable = false, length = 100)
     private String nomePet;
     
-    private int raca;
+    private String raca;
     
     @ManyToOne // Muitos pets para um dono
     @JoinColumn(name = "idTutor", nullable = false) // Foreign Key, puxando o id do tutor

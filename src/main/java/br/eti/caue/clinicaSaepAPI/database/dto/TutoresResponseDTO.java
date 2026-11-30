@@ -4,10 +4,11 @@
  */
 package br.eti.caue.clinicaSaepAPI.database.dto;
 
-/**
- *
- * @author digma
- */
-public record TutoresResponseDTO() {
+// No ResponseDTO escolhemos o que será informado do banco, então informações não necessárias não são enviadas por segurança (Dados Sensíveis)
 
+public record TutoresResponseDTO(
+    String nomeTutor,
+    int cpfTutor,
+    int telefoneTutor       
+    ) {
 }
