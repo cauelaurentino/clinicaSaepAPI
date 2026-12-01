@@ -1,0 +1,14 @@
+br\eti\caue\clinicaSaepAPI\service\TutorService.class
+br\eti\caue\clinicaSaepAPI\database\repository\PetsRepository.class
+br\eti\caue\clinicaSaepAPI\database\dto\AgendamentosRequestDTO.class
+br\eti\caue\clinicaSaepAPI\database\dto\AgendamentosResponseDTO.class
+br\eti\caue\clinicaSaepAPI\database\repository\TutorRepository.class
+br\eti\caue\clinicaSaepAPI\database\repository\AgendamentosRepository.class
+br\eti\caue\clinicaSaepAPI\ClinicaSaepApiApplication.class
+br\eti\caue\clinicaSaepAPI\database\dto\TutoresRequestDTO.class
+br\eti\caue\clinicaSaepAPI\database\dto\TutoresResponseDTO.class
+br\eti\caue\clinicaSaepAPI\database\dto\PetsResponseDTO.class
+br\eti\caue\clinicaSaepAPI\database\model\TutoresEntity.class
+br\eti\caue\clinicaSaepAPI\database\model\PetsEntity.class
+br\eti\caue\clinicaSaepAPI\database\dto\PetsRequestDTO.class
+br\eti\caue\clinicaSaepAPI\database\model\AgendamentosEntity.class
