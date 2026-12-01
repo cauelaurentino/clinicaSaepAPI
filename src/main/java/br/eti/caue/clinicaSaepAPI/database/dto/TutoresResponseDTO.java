@@ -11,4 +11,11 @@ public record TutoresResponseDTO(
     int cpfTutor,
     int telefoneTutor       
     ) {
+
+    public TutoresResponseDTO(String nomeTutor, int cpfTutor, int telefoneTutor) {
+        this.nomeTutor = nomeTutor;
+        this.cpfTutor = cpfTutor;
+        this.telefoneTutor = telefoneTutor;
+    }
+    
 }

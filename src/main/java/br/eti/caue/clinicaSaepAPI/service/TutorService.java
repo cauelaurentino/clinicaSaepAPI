@@ -45,18 +45,20 @@ public class TutorService {
     }
 
     // Ação 2: Listar todos os tutores
-    public List<TutoresResponseDTO> listarTodos() {
-        List<TutoresEntity> listaDoBanco = tutorRepository.findAll();
+    public List<TutoresResponseDTO> listarTodos() { // Informa que essa func irá retornar uma lista com o ResponseDTO dos tutores
+        List<TutoresEntity> listaDoBanco = tutorRepository.findAll(); // tutorRepository.findAll(): outro método pronto herdado de JpaRepository que dispara um SELECT * na tabela de tutores, tudo isso armazenado em uma variavel chamada listaDoBanco
         
         List<TutoresResponseDTO> listaResposta = new ArrayList<>();
 
-        for (TutoresEntity tutor : listaDoBanco) {
+        // Estrutura de repetição nativa do Java (for-each)
+        for (TutoresEntity tutor : listaDoBanco) { // Depois dos ":" é a lista original vinda do banco que será percorrida do início ao fim
             listaResposta.add(new TutoresResponseDTO(
                     tutor.getNomeTutor(),
                     tutor.getCpfTutor(),
                     tutor.getTelefoneTutor()
             ));
-        }
+        } // Ali em cima estamos pegando ele como uma entidade, da forma que veio do banco, e aqui agora estamos transformando ele em um dto para retornar no banco
+       
         return listaResposta;
     }
 }
