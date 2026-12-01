@@ -8,9 +8,11 @@ package br.eti.caue.clinicaSaepAPI.database.dto;
 
 public record PetsResponseDTO(
     String nomePet,
+    String especie,
     String raca,
-    Long idTutor,
+    long tutorPet,
     String nomeTutor,
     int telefoneTutor      
     ) {
+
 }

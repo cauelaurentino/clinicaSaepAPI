@@ -39,6 +39,8 @@ public class PetsEntity {
     @Column (nullable = false, length = 100)
     private String nomePet;
     
+    private String especie;
+    
     private String raca;
     
     @ManyToOne // Muitos pets para um dono

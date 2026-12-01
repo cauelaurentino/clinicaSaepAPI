@@ -57,7 +57,7 @@ public class TutorService {
                     tutor.getCpfTutor(),
                     tutor.getTelefoneTutor()
             ));
-        } // Ali em cima estamos pegando ele como uma entidade, da forma que veio do banco, e aqui agora estamos transformando ele em um dto para retornar no banco
+        } // Ali em cima estamos pegando (get) ele como uma entidade, da forma que veio do banco, e aqui agora estamos transformando ele em um dto para retornar no banco
        
         return listaResposta;
     }

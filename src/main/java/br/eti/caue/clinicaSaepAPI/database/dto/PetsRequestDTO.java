@@ -8,6 +8,7 @@ package br.eti.caue.clinicaSaepAPI.database.dto;
 
 public record PetsRequestDTO(
     String nomePet,
+    String especie,
     String raca,
     Long idTutor // Puxamos somente o ID, depois o controller e service pegam esse id e buscam o objeto TutoresEntity inteiro.
     ) {
